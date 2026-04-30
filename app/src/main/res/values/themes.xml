@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cambiamos "android:Theme.Material" por "Theme.AppCompat" -->
+    <style name="Theme.FakeStoreApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Puedes agregar colores aquí más tarde si quieres -->
+    </style>
+</resources>
